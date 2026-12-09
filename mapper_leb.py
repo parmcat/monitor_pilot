@@ -107,7 +107,7 @@ def create_lebanon_damage_map():
     m = folium.Map(
         location=lebanon_center,
         zoom_start=8,
-        tiles="Cartodb Positron"
+         tiles="OpenStreetMap"
     )
 
     
