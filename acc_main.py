@@ -114,21 +114,22 @@ with tab_a:
 
 with tab_hmz:
     st.header("Strait of Hormuz")
-    st.image("./PersianGulf_Map_T3.png", caption="The Strait of Hormuz forms a natural chokepoint for military and civilian vessels alike")
+    st.image(st.image(str(image_path), caption="The Strait of Hormuz forms a natural chokepoint for military and civilian vessels alike")
     st.markdown("""The Strait of Hormuz is a critical waterway separating Iran from other Persian Gulf countries, serving as a natural chokepoint due to its narrow breadth and relatively shallow, choppy waters. Approximately 21-30% of the world's petroleum-related trade passes through the Strait, which hosts several oil terminals where refined oil completes its journey and becomes ready for export. The region is also vital for natural gas extraction, given its proximity to major natural gas fields, and for seawater desalination infrastructure. While fuel's importance is widely recognized, many petroleum derivatives remain underappreciated despite their critical role in the global economy, including nitrogen fertilizers, clothing-grade polyester, consumer plastics, and numerous pharmaceutical goods such as solvents, binders, and drug coatings. Gulf countries depend heavily on water desalination because the region is naturally water-scarce, and demand has surged unprecedentedly in recent years. Paradoxically, some countries most in need of desalination cannot afford it, though for those that can, it is a lifeline. The Iranian government's armed blockade of the Strait has proven highly effective at raising prices across countless goods and services, pushing the global economy into a precarious situation. While some cargo ships have been permitted passage, only a fraction of necessary volume reaches global markets, leaving East and South Asian countries—which rely disproportionately on Gulf oil—particularly hard-hit. The U.S. naval blockade cannot operate within the Strait itself due to heavy fortification and insufficient depth for most US warships, so the "blockade-on-the-blockade" has been limited to the Gulf of Aden. This geographic constraint has catalyzed significant economic developments in the region, including the exchange of petroleum for Chinese Yuan instead of US Dollars, a major challenge to the petro-dollar system that historically tied petroleum exchanges to a single currency and enabled unilateral economic sanctions. Escalating tensions in the Bab al-Mandeb Strait of Yemen remain a concern, with potential to trigger a third conflict. For now, the Strait of Hormuz persists as a critical natural chokepoint for military and civilian vessels alike, creating a maritime danger zone that transcends the land borders of any single Gulf state. """)
 
     # path issues for image 
 
-    st.write("Working directory:", Path.cwd())
-    st.write("Image path resolves to:", Path("PersianGulf_Map_T3.png").resolve())
-    st.write("Image exists there:", Path("PersianGulf_Map_T3.png").is_file())
+    #st.write("Working directory:", Path.cwd())
+    #st.write("Image path resolves to:", Path("PersianGulf_Map_T3.png").resolve())
+    #st.write("Image exists there:", Path("PersianGulf_Map_T3.png").is_file())
 
     
     image_path = Path("/mount/src/monitor_pilot/PersianGulf_Map_T3.png")
 
-    st.write("Exists:", image_path.is_file())
-    st.write("Bytes:", image_path.stat().st_size if image_path.is_file() else None)
+    #st.write("Exists:", image_path.is_file())
+    #st.write("Bytes:", image_path.stat().st_size if image_path.is_file() else None)
 
+    '''
     try:
         with Image.open(image_path) as img:
             st.write("Format:", img.format)
@@ -136,7 +137,7 @@ with tab_hmz:
         st.image(str(image_path))
     except Exception as e:
         st.exception(e)
-
+    '''
     
     st.divider()
 
