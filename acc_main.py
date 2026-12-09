@@ -124,7 +124,7 @@ with tab_hmz:
     st.write("Image exists there:", Path("PersianGulf_Map_T3.png").is_file())
 
     
-    image_path = Path("/paste/the/resolved/path/here")
+    image_path = Path("/mount/src/monitor_pilot/PersianGulf_Map_T3.png")
 
     st.write("Exists:", image_path.is_file())
     st.write("Bytes:", image_path.stat().st_size if image_path.is_file() else None)
