@@ -294,7 +294,7 @@ def create_iran_damage_map():
     m = folium.Map(
         location=iran_center,
         zoom_start=6,
-        tiles="Cartodb Positron"
+        tiles="OpenStreetMap""
     )
 
 
