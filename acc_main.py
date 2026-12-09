@@ -1,5 +1,5 @@
 # imports
-
+from PIL import Image
 import streamlit as st
 from pathlib import Path
 import streamlit_themes as st_theme
