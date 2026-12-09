@@ -358,7 +358,7 @@ def create_iran_damage_map():
     # Add layer control
     folium.LayerControl().add_to(m)
     # folium.TileLayer('CartoDB positron').set_as_active().add_to(m)
-    folium.Map(location=[40, -100], zoom_start=4, tiles="OpenStreetMap")
+    # folium.Map(location=[40, -100], zoom_start=4, tiles="OpenStreetMap")
 
     # Save the map
     m.save('iran_damage_map.html')
