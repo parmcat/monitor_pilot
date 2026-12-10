@@ -1,8 +1,24 @@
-
 import folium
 from folium import plugins
 import pandas as pd
 import json
+import boto3
+from botocore.exceptions import ClientError
+
+# S3 refrence points 
+S3_BUCKET = None  #"lebanon-data"
+S3_POI_KEY = "poi_leb.json"
+S3_DAMAGE_KEY = "provinces_damage.json"
+
+
+def load_json_from_s3(bucket, key):
+    s3 = boto3.client("s3")
+    try:
+        response = s3.get_object(Bucket=bucket, Key=key)
+    except ClientError as e:
+        raise RuntimeError(f"Could not read s3://{bucket}/{key}: {e}") from e
+    return json.loads(response["Body"].read().decode("utf-8"))
+
 
 with open('LBN.json', 'r') as f:
     geojson_data = json.load(f)
@@ -100,7 +116,16 @@ poi_leb = [
 ]
 
 
-def create_lebanon_damage_map():
+def create_lebanon_damage_map(s3_bucket=S3_BUCKET):
+     # data source: S3 if a bucket is specified, otherwise variables
+    if s3_bucket:
+        poi_data = load_json_from_s3(s3_bucket, S3_POI_KEY)
+        damage_data = load_json_from_s3(s3_bucket, S3_DAMAGE_KEY)
+        print(f"Loaded POI and damage data from s3://{s3_bucket}")
+    else:
+        poi_data = poi_leb
+        damage_data = provinces_damage
+
 
     # Create the base map centered on Lebanon
     lebanon_center = [33.8547, 35.8623]
