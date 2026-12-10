@@ -166,7 +166,6 @@ def create_lebanon_damage_map(s3_bucket=S3_BUCKET):
         <div style="font-family: Arial; width: 200px;">
             <h4 style="margin: 5px 0;">{point['name']}</h4>
             <p style="margin: 5px 0;"><b>Province:</b> {point['province']}</p>
-            #<p style="margin: 5px 0;"><b>Notes:</b> {point['notes']}</p>
             <p style="margin: 5px 0;"><b>Damage Status:</b></p>
             <p style="margin: 5px 0; color: #d9534f;">{point['damage']}</p>
         </div>
