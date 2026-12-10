@@ -25,14 +25,14 @@ with open('LBN.json', 'r') as f:
 
 
 provinces_damage = {
-    'Beirut': 25,  
-    'MountLebanon': 20,
-    'North': 15,
-    'South': 60,  
+    'South': 80,  
+    'Nabatiyeh': 75,
+    'MountLebanon': 60,
+    'Beirut': 50,  
+    'Baalbak-Hermel': 45,
     'Bekaa': 35,
-    'Nabatiyeh': 50,
-    'Akkar':20,
-    'Baalbak-Hermel': 40,
+    'North': 30,
+    'Akaar': 25,
 }
 
 
@@ -45,7 +45,7 @@ poi_leb = [
         'lon': 35.4390,
         'province': 'Nabatieh',
         'damage': 'Severe',
-        'notes': 'Latest strike on April 27th'
+        
     },
     {
         'name': 'Nabatiyeh',
@@ -53,7 +53,7 @@ poi_leb = [
         'lon': 35.2281,
         'province': 'Nabatieh',
         'damage': 'Severe',
-        'notes': 'Latest strike on April 28th'
+        
     },
 
     {
@@ -62,7 +62,7 @@ poi_leb = [
         'lon': 35.5259,
         'province': 'Nabatieh',
         'damage': 'Severe',
-        'notes': 'Latest strike on April 26th'
+       
     },
 
 
@@ -72,7 +72,7 @@ poi_leb = [
         'lon': 35.4336,
         'province': 'Nabatieh',
         'damage': 'Severe',
-        'notes': 'Latest strike on April 28th'
+       
     },
 
 
@@ -82,7 +82,7 @@ poi_leb = [
         'lon': 35.2081,
         'province': 'South',
         'damage': 'Severe',
-        'notes': 'Latest strike on April 20th'
+        
     },
     
     {
@@ -91,7 +91,7 @@ poi_leb = [
         'lon': 35.4375,
         'province': 'Nabatieh',
         'damage': 'Moderate',
-        'notes': 'Latest strike on April 29th'
+        
     },
 
 
@@ -101,7 +101,7 @@ poi_leb = [
         'lon': 35.4181,
         'province': 'Nabatieh',
         'damage': 'Severe',
-        'notes': 'Latest strike on April 20th'
+       
     },
 
     {
@@ -110,7 +110,7 @@ poi_leb = [
         'lon': 35.5206,
         'province': 'Nabatieh',
         'damage': 'Severe',
-        'notes': 'Latest strike on April 20th'
+        
     },
     
 ]
